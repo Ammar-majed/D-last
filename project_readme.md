@@ -94,7 +94,3 @@ Scripts/
 | `< 15%` | **Very Bad** (Not counted as a valid attempt by default) |
 
 ---
-
-## License
-
-Specify your project license here (e.g., MIT License).
