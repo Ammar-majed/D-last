@@ -2,7 +2,7 @@
 
 **VRehab** is an interactive Virtual Reality (VR) rehabilitation prototype built in **Unity** for **Meta Quest** headsets. Designed to address low patient adherence and limited real-time feedback in traditional upper-limb physical therapy, VRehab guides patients through circular hand-and-shoulder tracing exercises using a virtual chalk/marker tool and evaluates motor performance in real time.
 
-> **Academic Context:** Developed as a Computer Science Graduation Project at **Jamoum University College, Umm Al-Qura University** (Group 10, June 2026).
+> **Academic Context:** Developed as a Computer Science Graduation Project at **Umm Al-Qura University** (June 2026).
 
 ---
 
@@ -119,10 +119,10 @@ Assets/Scripts/
 
 ## Team & Acknowledgments
 
-* **Project Team (Group 10):**
+* **Project Team:**
   * Ammar Majed Alharbi
   * Nawaf Fahad Alsulami
   * Mohammed Zuhair Alsabhani
   * Abdulaziz Siraj Alqurashi
   * Bander Abdullah Allhyani
-* **Supervisor:** Dr. Abdulaziz Alshaer — Department of Computer Science, Jamoum University College, Umm Al-Qura University.
+* **Supervisor:** Dr. Abdulaziz Alshaer — Department of Computer Science, Umm Al-Qura University.
